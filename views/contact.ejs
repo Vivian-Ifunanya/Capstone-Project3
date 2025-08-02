@@ -1,0 +1,33 @@
+
+
+<%- include("partials/header.ejs") %>
+
+<h2 class="text-center my-4 contact-title">GET IN TOUCH</h2>
+<p class="text-center mb-4 con-title">
+  We are here to assist you in your style journey.<br>
+  Contact us today for personalized fashion advice and wardrobe consultations.
+</p>
+
+<div class="container">
+  <form class="mx-auto" action="/contact" method="POST" style="max-width: 600px;">
+    <div class="mb-3">
+      <input name="name" type="text" class="form-control" placeholder="Name" />
+    </div>
+    <div class="mb-3">
+      <input name="email" type="email" class="form-control" placeholder="Email" />
+    </div>
+    <div class="mb-3">
+      <textarea name="text" class="form-control" placeholder="Comment" rows="5"></textarea>
+    </div>
+    <div class="text-center">
+      <input type="submit" value="SUBMIT" class="custom-submit-btn px-4" />
+    </div>
+  </form>
+</div>
+
+
+
+
+
+
+<%- include("partials/footer.ejs") %>

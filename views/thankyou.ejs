@@ -1,0 +1,14 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container text-center py-5">
+  <% if (name && comment) { %>
+    <h2 class="mb-4">Thank you, <%= name %>!</h2>
+    <p>Your message:</p>
+    <blockquote class="blockquote"><em><%= comment %></em></blockquote>
+  <% } else { %>
+    <h2 class="mb-4">Thank you!</h2>
+    <p>Your message has been received.</p>
+  <% } %>
+</div>
+
+<%- include("partials/footer.ejs") %>
